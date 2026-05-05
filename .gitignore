@@ -36,6 +36,15 @@ yarn-error.log*
 # vercel
 .vercel
 
+# vite
+dist/
+.vite/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# legacy / experiments in this repo (not deployed)
+app/
+my-app/
+my-slides/
